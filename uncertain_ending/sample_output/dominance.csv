@@ -1,0 +1,505 @@
+players,multiplier,info_price,min_rounds,max_rounds,strategy,mean_profit,top_mean_profit,best_reply_share,dominates_all,dominates
+3,1.2,0.0,5,15,FreeRider,22.6573,1,0.5,0,
+3,1.2,0.0,5,15,Altruist,1.3442,0,0,0,
+3,1.2,0.0,5,15,ConditionalCooperator,12.2248,0,0,0,Altruist
+3,1.2,0.0,5,15,GrimTrigger,14.1883,0,0,0,Altruist ConditionalCooperator
+3,1.2,0.0,5,15,Insider,13.0384,0,0.2857,0,
+3,1.2,0.0,5,15,Wary,14.3841,0,0.0714,0,Altruist ConditionalCooperator
+3,1.2,0.0,5,15,EndgameGuesser,14.5302,0,0.1429,0,Altruist ConditionalCooperator
+3,1.2,0.0,10,20,FreeRider,29.6889,1,0.4643,0,
+3,1.2,0.0,10,20,Altruist,3.7461,0,0,0,
+3,1.2,0.0,10,20,ConditionalCooperator,19.9018,0,0,0,Altruist
+3,1.2,0.0,10,20,GrimTrigger,22.3307,0,0,0,Altruist ConditionalCooperator
+3,1.2,0.0,10,20,Insider,20.7123,0,0.2857,0,
+3,1.2,0.0,10,20,Wary,22.0438,0,0.1071,0,Altruist ConditionalCooperator
+3,1.2,0.0,10,20,EndgameGuesser,22.207,0,0.1429,0,Altruist ConditionalCooperator
+3,1.2,3.0,5,15,FreeRider,22.6573,1,0.5,0,
+3,1.2,3.0,5,15,Altruist,1.3442,0,0,0,
+3,1.2,3.0,5,15,ConditionalCooperator,12.2248,0,0,0,Altruist
+3,1.2,3.0,5,15,GrimTrigger,14.1883,0,0,0,Altruist ConditionalCooperator
+3,1.2,3.0,5,15,Insider,10.0384,0,0.1429,0,
+3,1.2,3.0,5,15,Wary,14.3841,0,0.1071,0,Altruist ConditionalCooperator
+3,1.2,3.0,5,15,EndgameGuesser,14.5302,0,0.25,0,Altruist ConditionalCooperator
+3,1.2,3.0,10,20,FreeRider,29.6889,1,0.4643,0,
+3,1.2,3.0,10,20,Altruist,3.7461,0,0,0,
+3,1.2,3.0,10,20,ConditionalCooperator,19.9018,0,0,0,Altruist
+3,1.2,3.0,10,20,GrimTrigger,22.3307,0,0,0,Altruist ConditionalCooperator
+3,1.2,3.0,10,20,Insider,17.7123,0,0.1429,0,
+3,1.2,3.0,10,20,Wary,22.0438,0,0.1429,0,Altruist ConditionalCooperator
+3,1.2,3.0,10,20,EndgameGuesser,22.207,0,0.25,0,Altruist ConditionalCooperator
+3,1.2,8.0,5,15,FreeRider,22.6573,1,0.5,0,
+3,1.2,8.0,5,15,Altruist,1.3442,0,0,0,
+3,1.2,8.0,5,15,ConditionalCooperator,12.2248,0,0,0,Altruist Insider
+3,1.2,8.0,5,15,GrimTrigger,14.1883,0,0,0,Altruist ConditionalCooperator Insider
+3,1.2,8.0,5,15,Insider,5.0384,0,0,0,
+3,1.2,8.0,5,15,Wary,14.3841,0,0.1071,0,Altruist ConditionalCooperator Insider
+3,1.2,8.0,5,15,EndgameGuesser,14.5302,0,0.3929,0,Altruist ConditionalCooperator Insider
+3,1.2,8.0,10,20,FreeRider,29.6889,1,0.4643,0,
+3,1.2,8.0,10,20,Altruist,3.7461,0,0,0,
+3,1.2,8.0,10,20,ConditionalCooperator,19.9018,0,0,0,Altruist Insider
+3,1.2,8.0,10,20,GrimTrigger,22.3307,0,0,0,Altruist ConditionalCooperator Insider
+3,1.2,8.0,10,20,Insider,12.7123,0,0,0,
+3,1.2,8.0,10,20,Wary,22.0438,0,0.1429,0,Altruist ConditionalCooperator Insider
+3,1.2,8.0,10,20,EndgameGuesser,22.207,0,0.3929,0,Altruist ConditionalCooperator Insider
+3,2.0,0.0,5,15,FreeRider,37.7621,0,0.4286,0,
+3,2.0,0.0,5,15,Altruist,68.9069,0,0.1071,0,
+3,2.0,0.0,5,15,ConditionalCooperator,72.6339,0,0.1071,0,Altruist
+3,2.0,0.0,5,15,GrimTrigger,73.3442,1,0.25,0,Altruist ConditionalCooperator
+3,2.0,0.0,5,15,Insider,65.4319,0,0.4643,0,
+3,2.0,0.0,5,15,Wary,68.7137,0,0.1429,0,
+3,2.0,0.0,5,15,EndgameGuesser,72.5815,0,0.0357,0,
+3,2.0,0.0,10,20,FreeRider,49.7694,0,0.4286,0,
+3,2.0,0.0,10,20,Altruist,105.8117,0,0.1071,0,
+3,2.0,0.0,10,20,ConditionalCooperator,111.0347,0,0.1071,0,Altruist
+3,2.0,0.0,10,20,GrimTrigger,112.0346,1,0.25,0,Altruist ConditionalCooperator
+3,2.0,0.0,10,20,Insider,103.8484,0,0.4643,0,
+3,2.0,0.0,10,20,Wary,107.1119,0,0.1429,0,
+3,2.0,0.0,10,20,EndgameGuesser,110.9822,0,0.0357,0,
+3,2.0,3.0,5,15,FreeRider,37.7621,0,0.4286,0,
+3,2.0,3.0,5,15,Altruist,68.9069,0,0.1071,0,
+3,2.0,3.0,5,15,ConditionalCooperator,72.6339,0,0.1071,0,Altruist
+3,2.0,3.0,5,15,GrimTrigger,73.3442,1,0.25,0,Altruist ConditionalCooperator
+3,2.0,3.0,5,15,Insider,62.4319,0,0.2143,0,
+3,2.0,3.0,5,15,Wary,68.7137,0,0.1429,0,
+3,2.0,3.0,5,15,EndgameGuesser,72.5815,0,0.2143,0,
+3,2.0,3.0,10,20,FreeRider,49.7694,0,0.4286,0,
+3,2.0,3.0,10,20,Altruist,105.8117,0,0.1071,0,
+3,2.0,3.0,10,20,ConditionalCooperator,111.0347,0,0.1071,0,Altruist
+3,2.0,3.0,10,20,GrimTrigger,112.0346,1,0.25,0,Altruist ConditionalCooperator
+3,2.0,3.0,10,20,Insider,100.8484,0,0.2143,0,
+3,2.0,3.0,10,20,Wary,107.1119,0,0.1429,0,
+3,2.0,3.0,10,20,EndgameGuesser,110.9822,0,0.2143,0,
+3,2.0,8.0,5,15,FreeRider,37.7621,0,0.4286,0,
+3,2.0,8.0,5,15,Altruist,68.9069,0,0.3214,0,
+3,2.0,8.0,5,15,ConditionalCooperator,72.6339,0,0.3214,0,Altruist Insider
+3,2.0,8.0,5,15,GrimTrigger,73.3442,1,0.4643,0,Altruist ConditionalCooperator Insider
+3,2.0,8.0,5,15,Insider,57.4319,0,0,0,
+3,2.0,8.0,5,15,Wary,68.7137,0,0.2857,0,
+3,2.0,8.0,5,15,EndgameGuesser,72.5815,0,0.2143,0,Insider
+3,2.0,8.0,10,20,FreeRider,49.7694,0,0.4286,0,
+3,2.0,8.0,10,20,Altruist,105.8117,0,0.3214,0,
+3,2.0,8.0,10,20,ConditionalCooperator,111.0347,0,0.3214,0,Altruist Insider
+3,2.0,8.0,10,20,GrimTrigger,112.0346,1,0.4643,0,Altruist ConditionalCooperator Insider
+3,2.0,8.0,10,20,Insider,95.8484,0,0,0,
+3,2.0,8.0,10,20,Wary,107.1119,0,0.2857,0,
+3,2.0,8.0,10,20,EndgameGuesser,110.9822,0,0.2143,0,Insider
+3,2.8,0.0,5,15,FreeRider,52.8669,0,0.1429,0,
+3,2.8,0.0,5,15,Altruist,136.4697,1,0.3571,0,
+3,2.8,0.0,5,15,ConditionalCooperator,133.043,0,0.1429,0,Wary
+3,2.8,0.0,5,15,GrimTrigger,132.5,0,0.1429,0,
+3,2.8,0.0,5,15,Insider,117.8254,0,0.5,0,
+3,2.8,0.0,5,15,Wary,123.0434,0,0.1429,0,
+3,2.8,0.0,5,15,EndgameGuesser,130.6328,0,0,0,
+3,2.8,0.0,10,20,FreeRider,69.6772,0,0.1429,0,
+3,2.8,0.0,10,20,Altruist,208.1364,1,0.3571,0,
+3,2.8,0.0,10,20,ConditionalCooperator,202.1675,0,0.1429,0,Wary
+3,2.8,0.0,10,20,GrimTrigger,201.6667,0,0.1429,0,
+3,2.8,0.0,10,20,Insider,186.9846,0,0.5,0,
+3,2.8,0.0,10,20,Wary,192.18,0,0.1429,0,
+3,2.8,0.0,10,20,EndgameGuesser,199.7574,0,0,0,
+3,2.8,3.0,5,15,FreeRider,52.8669,0,0.1429,0,
+3,2.8,3.0,5,15,Altruist,136.4697,1,0.7143,0,
+3,2.8,3.0,5,15,ConditionalCooperator,133.043,0,0.5,0,Insider Wary
+3,2.8,3.0,5,15,GrimTrigger,132.5,0,0.4643,0,
+3,2.8,3.0,5,15,Insider,114.8254,0,0,0,
+3,2.8,3.0,5,15,Wary,123.0434,0,0.3214,0,
+3,2.8,3.0,5,15,EndgameGuesser,130.6328,0,0.1071,0,
+3,2.8,3.0,10,20,FreeRider,69.6772,0,0.1429,0,
+3,2.8,3.0,10,20,Altruist,208.1364,1,0.7143,0,
+3,2.8,3.0,10,20,ConditionalCooperator,202.1675,0,0.5,0,Insider Wary
+3,2.8,3.0,10,20,GrimTrigger,201.6667,0,0.4643,0,
+3,2.8,3.0,10,20,Insider,183.9846,0,0,0,
+3,2.8,3.0,10,20,Wary,192.18,0,0.3214,0,
+3,2.8,3.0,10,20,EndgameGuesser,199.7574,0,0.1071,0,
+3,2.8,8.0,5,15,FreeRider,52.8669,0,0.1429,0,
+3,2.8,8.0,5,15,Altruist,136.4697,1,0.7143,0,Insider
+3,2.8,8.0,5,15,ConditionalCooperator,133.043,0,0.5,0,Insider Wary
+3,2.8,8.0,5,15,GrimTrigger,132.5,0,0.4643,0,Insider
+3,2.8,8.0,5,15,Insider,109.8254,0,0,0,
+3,2.8,8.0,5,15,Wary,123.0434,0,0.3214,0,
+3,2.8,8.0,5,15,EndgameGuesser,130.6328,0,0.1071,0,
+3,2.8,8.0,10,20,FreeRider,69.6772,0,0.1429,0,
+3,2.8,8.0,10,20,Altruist,208.1364,1,0.7143,0,
+3,2.8,8.0,10,20,ConditionalCooperator,202.1675,0,0.5,0,Insider Wary
+3,2.8,8.0,10,20,GrimTrigger,201.6667,0,0.4643,0,Insider
+3,2.8,8.0,10,20,Insider,178.9846,0,0,0,
+3,2.8,8.0,10,20,Wary,192.18,0,0.3214,0,
+3,2.8,8.0,10,20,EndgameGuesser,199.7574,0,0.1071,0,
+4,1.2,0.0,5,15,FreeRider,29.1312,1,0.75,0,
+4,1.2,0.0,5,15,Altruist,-5.4572,0,0,0,
+4,1.2,0.0,5,15,ConditionalCooperator,10.2218,0,0,0,Altruist
+4,1.2,0.0,5,15,GrimTrigger,14.9996,0,0,0,Altruist ConditionalCooperator
+4,1.2,0.0,5,15,Insider,11.2558,0,0.1071,0,
+4,1.2,0.0,5,15,Wary,14.5479,0,0.0952,0,Altruist ConditionalCooperator
+4,1.2,0.0,5,15,EndgameGuesser,12.8952,0,0.0476,0,Altruist ConditionalCooperator
+4,1.2,0.0,10,20,FreeRider,38.331,1,0.631,0,
+4,1.2,0.0,10,20,Altruist,-5.5957,0,0,0,
+4,1.2,0.0,10,20,ConditionalCooperator,17.2679,0,0,0,Altruist
+4,1.2,0.0,10,20,GrimTrigger,23.1736,0,0,0,Altruist ConditionalCooperator
+4,1.2,0.0,10,20,Insider,18.2845,0,0.1429,0,
+4,1.2,0.0,10,20,Wary,21.5,0,0.1071,0,Altruist ConditionalCooperator
+4,1.2,0.0,10,20,EndgameGuesser,19.92,0,0.119,0,Altruist ConditionalCooperator
+4,1.2,3.0,5,15,FreeRider,29.1312,1,0.7619,0,
+4,1.2,3.0,5,15,Altruist,-5.4572,0,0,0,
+4,1.2,3.0,5,15,ConditionalCooperator,10.2218,0,0,0,Altruist
+4,1.2,3.0,5,15,GrimTrigger,14.9996,0,0,0,Altruist ConditionalCooperator
+4,1.2,3.0,5,15,Insider,8.2558,0,0.0476,0,
+4,1.2,3.0,5,15,Wary,14.5479,0,0.1071,0,Altruist ConditionalCooperator
+4,1.2,3.0,5,15,EndgameGuesser,12.8952,0,0.0833,0,Altruist ConditionalCooperator
+4,1.2,3.0,10,20,FreeRider,38.331,1,0.631,0,
+4,1.2,3.0,10,20,Altruist,-5.5957,0,0,0,
+4,1.2,3.0,10,20,ConditionalCooperator,17.2679,0,0,0,Altruist
+4,1.2,3.0,10,20,GrimTrigger,23.1736,0,0,0,Altruist ConditionalCooperator
+4,1.2,3.0,10,20,Insider,15.2845,0,0.0476,0,
+4,1.2,3.0,10,20,Wary,21.5,0,0.119,0,Altruist ConditionalCooperator
+4,1.2,3.0,10,20,EndgameGuesser,19.92,0,0.2024,0,Altruist ConditionalCooperator
+4,1.2,8.0,5,15,FreeRider,29.1312,1,0.7619,0,
+4,1.2,8.0,5,15,Altruist,-5.4572,0,0,0,
+4,1.2,8.0,5,15,ConditionalCooperator,10.2218,0,0,0,Altruist Insider
+4,1.2,8.0,5,15,GrimTrigger,14.9996,0,0,0,Altruist ConditionalCooperator Insider
+4,1.2,8.0,5,15,Insider,3.2558,0,0,0,
+4,1.2,8.0,5,15,Wary,14.5479,0,0.1071,0,Altruist ConditionalCooperator Insider
+4,1.2,8.0,5,15,EndgameGuesser,12.8952,0,0.131,0,Altruist ConditionalCooperator Insider
+4,1.2,8.0,10,20,FreeRider,38.331,1,0.631,0,
+4,1.2,8.0,10,20,Altruist,-5.5957,0,0,0,
+4,1.2,8.0,10,20,ConditionalCooperator,17.2679,0,0,0,Altruist Insider
+4,1.2,8.0,10,20,GrimTrigger,23.1736,0,0,0,Altruist ConditionalCooperator Insider
+4,1.2,8.0,10,20,Insider,10.2845,0,0,0,
+4,1.2,8.0,10,20,Wary,21.5,0,0.119,0,Altruist ConditionalCooperator Insider
+4,1.2,8.0,10,20,EndgameGuesser,19.92,0,0.25,0,Altruist ConditionalCooperator Insider
+4,2.0,0.0,5,15,FreeRider,48.5608,0,0.5238,0,
+4,2.0,0.0,5,15,Altruist,57.5508,0,0.0357,0,
+4,2.0,0.0,5,15,ConditionalCooperator,66.0035,0,0.0357,0,Altruist
+4,2.0,0.0,5,15,GrimTrigger,68.423,1,0.0357,0,Altruist ConditionalCooperator
+4,2.0,0.0,5,15,Insider,60.0343,0,0.2976,0,
+4,2.0,0.0,5,15,Wary,64.6653,0,0.0952,0,
+4,2.0,0.0,5,15,EndgameGuesser,67.0732,0,0.0952,0,
+4,2.0,0.0,10,20,FreeRider,64.4204,0,0.5238,0,
+4,2.0,0.0,10,20,Altruist,89.4994,0,0.0357,0,
+4,2.0,0.0,10,20,ConditionalCooperator,101.4156,0,0.0357,0,Altruist
+4,2.0,0.0,10,20,GrimTrigger,104.5398,1,0.0357,0,Altruist ConditionalCooperator
+4,2.0,0.0,10,20,Insider,95.5115,0,0.2976,0,
+4,2.0,0.0,10,20,Wary,100.0459,0,0.0952,0,
+4,2.0,0.0,10,20,EndgameGuesser,102.4834,0,0.0952,0,
+4,2.0,3.0,5,15,FreeRider,48.5608,0,0.5238,0,
+4,2.0,3.0,5,15,Altruist,57.5508,0,0.0357,0,
+4,2.0,3.0,5,15,ConditionalCooperator,66.0035,0,0.0357,0,Altruist
+4,2.0,3.0,5,15,GrimTrigger,68.423,1,0.0357,0,Altruist ConditionalCooperator
+4,2.0,3.0,5,15,Insider,57.0343,0,0.131,0,
+4,2.0,3.0,5,15,Wary,64.6653,0,0.0952,0,
+4,2.0,3.0,5,15,EndgameGuesser,67.0732,0,0.25,0,
+4,2.0,3.0,10,20,FreeRider,64.4204,0,0.5238,0,
+4,2.0,3.0,10,20,Altruist,89.4994,0,0.0357,0,
+4,2.0,3.0,10,20,ConditionalCooperator,101.4156,0,0.0357,0,Altruist
+4,2.0,3.0,10,20,GrimTrigger,104.5398,1,0.0357,0,Altruist ConditionalCooperator
+4,2.0,3.0,10,20,Insider,92.5115,0,0.131,0,
+4,2.0,3.0,10,20,Wary,100.0459,0,0.0952,0,
+4,2.0,3.0,10,20,EndgameGuesser,102.4834,0,0.25,0,
+4,2.0,8.0,5,15,FreeRider,48.5608,0,0.5238,0,
+4,2.0,8.0,5,15,Altruist,57.5508,0,0.1071,0,
+4,2.0,8.0,5,15,ConditionalCooperator,66.0035,0,0.1071,0,Altruist Insider
+4,2.0,8.0,5,15,GrimTrigger,68.423,1,0.1071,0,Altruist ConditionalCooperator Insider
+4,2.0,8.0,5,15,Insider,52.0343,0,0,0,
+4,2.0,8.0,5,15,Wary,64.6653,0,0.1429,0,
+4,2.0,8.0,5,15,EndgameGuesser,67.0732,0,0.3095,0,
+4,2.0,8.0,10,20,FreeRider,64.4204,0,0.5238,0,
+4,2.0,8.0,10,20,Altruist,89.4994,0,0.1071,0,
+4,2.0,8.0,10,20,ConditionalCooperator,101.4156,0,0.1071,0,Altruist Insider
+4,2.0,8.0,10,20,GrimTrigger,104.5398,1,0.1071,0,Altruist ConditionalCooperator Insider
+4,2.0,8.0,10,20,Insider,87.5115,0,0,0,
+4,2.0,8.0,10,20,Wary,100.0459,0,0.1429,0,
+4,2.0,8.0,10,20,EndgameGuesser,102.4834,0,0.3095,0,
+4,2.8,0.0,5,15,FreeRider,67.9851,0,0.2738,0,
+4,2.8,0.0,5,15,Altruist,120.5712,0,0.25,0,
+4,2.8,0.0,5,15,ConditionalCooperator,121.7852,0,0.1071,0,
+4,2.8,0.0,5,15,GrimTrigger,121.8442,1,0.131,0,
+4,2.8,0.0,5,15,Insider,108.8128,0,0.369,0,
+4,2.8,0.0,5,15,Wary,114.7826,0,0.1548,0,
+4,2.8,0.0,5,15,EndgameGuesser,121.2513,0,0.0357,0,
+4,2.8,0.0,10,20,FreeRider,90.1923,0,0.2738,0,
+4,2.8,0.0,10,20,Altruist,185.2954,0,0.2619,0,
+4,2.8,0.0,10,20,ConditionalCooperator,185.5425,0,0.1071,0,
+4,2.8,0.0,10,20,GrimTrigger,185.741,1,0.131,0,
+4,2.8,0.0,10,20,Insider,172.7089,0,0.369,0,
+4,2.8,0.0,10,20,Wary,178.5707,0,0.1429,0,
+4,2.8,0.0,10,20,EndgameGuesser,185.0083,0,0.0357,0,
+4,2.8,3.0,5,15,FreeRider,67.9851,0,0.2738,0,
+4,2.8,3.0,5,15,Altruist,120.5712,0,0.4167,0,
+4,2.8,3.0,5,15,ConditionalCooperator,121.7852,0,0.2738,0,Insider
+4,2.8,3.0,5,15,GrimTrigger,121.8442,1,0.3214,0,
+4,2.8,3.0,5,15,Insider,105.8128,0,0.1667,0,
+4,2.8,3.0,5,15,Wary,114.7826,0,0.25,0,
+4,2.8,3.0,5,15,EndgameGuesser,121.2513,0,0.2143,0,
+4,2.8,3.0,10,20,FreeRider,90.1923,0,0.2738,0,
+4,2.8,3.0,10,20,Altruist,185.2954,0,0.4286,0,
+4,2.8,3.0,10,20,ConditionalCooperator,185.5425,0,0.2738,0,Insider
+4,2.8,3.0,10,20,GrimTrigger,185.741,1,0.3214,0,
+4,2.8,3.0,10,20,Insider,169.7089,0,0.1667,0,
+4,2.8,3.0,10,20,Wary,178.5707,0,0.2381,0,
+4,2.8,3.0,10,20,EndgameGuesser,185.0083,0,0.2143,0,
+4,2.8,8.0,5,15,FreeRider,67.9851,0,0.2738,0,
+4,2.8,8.0,5,15,Altruist,120.5712,0,0.4167,0,
+4,2.8,8.0,5,15,ConditionalCooperator,121.7852,0,0.2738,0,Insider
+4,2.8,8.0,5,15,GrimTrigger,121.8442,1,0.3214,0,Insider
+4,2.8,8.0,5,15,Insider,100.8128,0,0,0,
+4,2.8,8.0,5,15,Wary,114.7826,0,0.25,0,
+4,2.8,8.0,5,15,EndgameGuesser,121.2513,0,0.2143,0,
+4,2.8,8.0,10,20,FreeRider,90.1923,0,0.2738,0,
+4,2.8,8.0,10,20,Altruist,185.2954,0,0.4286,0,
+4,2.8,8.0,10,20,ConditionalCooperator,185.5425,0,0.2738,0,Insider
+4,2.8,8.0,10,20,GrimTrigger,185.741,1,0.3214,0,Insider
+4,2.8,8.0,10,20,Insider,164.7089,0,0,0,
+4,2.8,8.0,10,20,Wary,178.5707,0,0.2381,0,
+4,2.8,8.0,10,20,EndgameGuesser,185.0083,0,0.2143,0,
+5,1.2,0.0,5,15,FreeRider,33.4204,1,0.8333,0,
+5,1.2,0.0,5,15,Altruist,-10.8902,0,0,0,
+5,1.2,0.0,5,15,ConditionalCooperator,8.7863,0,0,0,Altruist
+5,1.2,0.0,5,15,GrimTrigger,16.5203,0,0,0,Altruist ConditionalCooperator
+5,1.2,0.0,5,15,Insider,10.0035,0,0.0619,0,
+5,1.2,0.0,5,15,Wary,14.9064,0,0.0619,0,Altruist ConditionalCooperator
+5,1.2,0.0,5,15,EndgameGuesser,11.5786,0,0.0429,0,Altruist ConditionalCooperator
+5,1.2,0.0,10,20,FreeRider,44.3746,1,0.7857,0,
+5,1.2,0.0,10,20,Altruist,-13.0444,0,0,0,
+5,1.2,0.0,10,20,ConditionalCooperator,15.3754,0,0,0,Altruist
+5,1.2,0.0,10,20,GrimTrigger,24.9726,0,0,0,Altruist ConditionalCooperator
+5,1.2,0.0,10,20,Insider,16.5516,0,0.0619,0,
+5,1.2,0.0,10,20,Wary,21.2888,0,0.1048,0,Altruist ConditionalCooperator
+5,1.2,0.0,10,20,EndgameGuesser,18.1175,0,0.0476,0,Altruist ConditionalCooperator
+5,1.2,3.0,5,15,FreeRider,33.4204,1,0.8429,0,
+5,1.2,3.0,5,15,Altruist,-10.8902,0,0,0,
+5,1.2,3.0,5,15,ConditionalCooperator,8.7863,0,0,0,Altruist
+5,1.2,3.0,5,15,GrimTrigger,16.5203,0,0,0,Altruist ConditionalCooperator
+5,1.2,3.0,5,15,Insider,7.0035,0,0.0286,0,
+5,1.2,3.0,5,15,Wary,14.9064,0,0.0667,0,Altruist ConditionalCooperator
+5,1.2,3.0,5,15,EndgameGuesser,11.5786,0,0.0619,0,Altruist ConditionalCooperator
+5,1.2,3.0,10,20,FreeRider,44.3746,1,0.7857,0,
+5,1.2,3.0,10,20,Altruist,-13.0444,0,0,0,
+5,1.2,3.0,10,20,ConditionalCooperator,15.3754,0,0,0,Altruist
+5,1.2,3.0,10,20,GrimTrigger,24.9726,0,0,0,Altruist ConditionalCooperator
+5,1.2,3.0,10,20,Insider,13.5516,0,0.0286,0,
+5,1.2,3.0,10,20,Wary,21.2888,0,0.1095,0,Altruist ConditionalCooperator
+5,1.2,3.0,10,20,EndgameGuesser,18.1175,0,0.0762,0,Altruist ConditionalCooperator
+5,1.2,8.0,5,15,FreeRider,33.4204,1,0.8429,0,
+5,1.2,8.0,5,15,Altruist,-10.8902,0,0,0,
+5,1.2,8.0,5,15,ConditionalCooperator,8.7863,0,0,0,Altruist Insider
+5,1.2,8.0,5,15,GrimTrigger,16.5203,0,0,0,Altruist ConditionalCooperator Insider
+5,1.2,8.0,5,15,Insider,2.0035,0,0,0,
+5,1.2,8.0,5,15,Wary,14.9064,0,0.0714,0,Altruist ConditionalCooperator Insider
+5,1.2,8.0,5,15,EndgameGuesser,11.5786,0,0.0857,0,Altruist ConditionalCooperator Insider
+5,1.2,8.0,10,20,FreeRider,44.3746,1,0.7857,0,
+5,1.2,8.0,10,20,Altruist,-13.0444,0,0,0,
+5,1.2,8.0,10,20,ConditionalCooperator,15.3754,0,0,0,Altruist Insider
+5,1.2,8.0,10,20,GrimTrigger,24.9726,0,0,0,Altruist ConditionalCooperator Insider
+5,1.2,8.0,10,20,Insider,8.5516,0,0,0,
+5,1.2,8.0,10,20,Wary,21.2888,0,0.1143,0,Altruist ConditionalCooperator Insider
+5,1.2,8.0,10,20,EndgameGuesser,18.1175,0,0.1,0,Altruist ConditionalCooperator Insider
+5,2.0,0.0,5,15,FreeRider,55.722,0,0.5952,0,
+5,2.0,0.0,5,15,Altruist,48.4489,0,0.019,0,
+5,2.0,0.0,5,15,ConditionalCooperator,61.3078,0,0.019,0,Altruist
+5,2.0,0.0,5,15,GrimTrigger,66.0129,1,0.019,0,Altruist ConditionalCooperator
+5,2.0,0.0,5,15,Insider,56.3645,0,0.219,0,
+5,2.0,0.0,5,15,Wary,62.2762,0,0.0905,0,
+5,2.0,0.0,5,15,EndgameGuesser,62.9279,0,0.1,0,
+5,2.0,0.0,10,20,FreeRider,74.6432,0,0.5905,0,
+5,2.0,0.0,10,20,Altruist,76.2947,0,0.019,0,
+5,2.0,0.0,10,20,ConditionalCooperator,94.616,0,0.019,0,Altruist
+5,2.0,0.0,10,20,GrimTrigger,100.4851,1,0.019,0,Altruist ConditionalCooperator
+5,2.0,0.0,10,20,Insider,89.7707,0,0.219,0,
+5,2.0,0.0,10,20,Wary,95.49,0,0.0952,0,
+5,2.0,0.0,10,20,EndgameGuesser,96.2291,0,0.1,0,
+5,2.0,3.0,5,15,FreeRider,55.722,0,0.5952,0,
+5,2.0,3.0,5,15,Altruist,48.4489,0,0.019,0,
+5,2.0,3.0,5,15,ConditionalCooperator,61.3078,0,0.019,0,Altruist
+5,2.0,3.0,5,15,GrimTrigger,66.0129,1,0.019,0,Altruist ConditionalCooperator
+5,2.0,3.0,5,15,Insider,53.3645,0,0.0905,0,
+5,2.0,3.0,5,15,Wary,62.2762,0,0.0905,0,
+5,2.0,3.0,5,15,EndgameGuesser,62.9279,0,0.2286,0,
+5,2.0,3.0,10,20,FreeRider,74.6432,0,0.5905,0,
+5,2.0,3.0,10,20,Altruist,76.2947,0,0.019,0,
+5,2.0,3.0,10,20,ConditionalCooperator,94.616,0,0.019,0,Altruist
+5,2.0,3.0,10,20,GrimTrigger,100.4851,1,0.019,0,Altruist ConditionalCooperator
+5,2.0,3.0,10,20,Insider,86.7707,0,0.0905,0,
+5,2.0,3.0,10,20,Wary,95.49,0,0.0952,0,
+5,2.0,3.0,10,20,EndgameGuesser,96.2291,0,0.2286,0,
+5,2.0,8.0,5,15,FreeRider,55.722,0,0.5952,0,
+5,2.0,8.0,5,15,Altruist,48.4489,0,0.0524,0,
+5,2.0,8.0,5,15,ConditionalCooperator,61.3078,0,0.0524,0,Altruist Insider
+5,2.0,8.0,5,15,GrimTrigger,66.0129,1,0.0524,0,Altruist ConditionalCooperator Insider
+5,2.0,8.0,5,15,Insider,48.3645,0,0,0,
+5,2.0,8.0,5,15,Wary,62.2762,0,0.1143,0,
+5,2.0,8.0,5,15,EndgameGuesser,62.9279,0,0.2905,0,
+5,2.0,8.0,10,20,FreeRider,74.6432,0,0.5905,0,
+5,2.0,8.0,10,20,Altruist,76.2947,0,0.0524,0,
+5,2.0,8.0,10,20,ConditionalCooperator,94.616,0,0.0524,0,Altruist Insider
+5,2.0,8.0,10,20,GrimTrigger,100.4851,1,0.0524,0,Altruist ConditionalCooperator Insider
+5,2.0,8.0,10,20,Insider,81.7707,0,0,0,
+5,2.0,8.0,10,20,Wary,95.49,0,0.119,0,
+5,2.0,8.0,10,20,EndgameGuesser,96.2291,0,0.2905,0,
+5,2.8,0.0,5,15,FreeRider,78.0108,0,0.3762,0,
+5,2.8,0.0,5,15,Altruist,107.8285,0,0.1429,0,
+5,2.8,0.0,5,15,ConditionalCooperator,113.8282,0,0.0667,0,
+5,2.8,0.0,5,15,GrimTrigger,115.4986,1,0.081,0,
+5,2.8,0.0,5,15,Insider,102.7245,0,0.3143,0,
+5,2.8,0.0,5,15,Wary,109.6449,0,0.1524,0,
+5,2.8,0.0,5,15,EndgameGuesser,114.2756,0,0.0667,0,
+5,2.8,0.0,10,20,FreeRider,104.5491,0,0.3762,0,
+5,2.8,0.0,10,20,Altruist,166.7396,0,0.1571,0,
+5,2.8,0.0,10,20,ConditionalCooperator,173.8112,0,0.0667,0,
+5,2.8,0.0,10,20,GrimTrigger,175.7868,1,0.081,0,
+5,2.8,0.0,10,20,Insider,162.9193,0,0.3143,0,
+5,2.8,0.0,10,20,Wary,169.6321,0,0.1381,0,
+5,2.8,0.0,10,20,EndgameGuesser,174.2554,0,0.0667,0,
+5,2.8,3.0,5,15,FreeRider,78.0108,0,0.3762,0,
+5,2.8,3.0,5,15,Altruist,107.8285,0,0.1476,0,
+5,2.8,3.0,5,15,ConditionalCooperator,113.8282,0,0.0667,0,
+5,2.8,3.0,5,15,GrimTrigger,115.4986,1,0.081,0,
+5,2.8,3.0,5,15,Insider,99.7245,0,0.119,0,
+5,2.8,3.0,5,15,Wary,109.6449,0,0.1524,0,
+5,2.8,3.0,5,15,EndgameGuesser,114.2756,0,0.2571,0,
+5,2.8,3.0,10,20,FreeRider,104.5491,0,0.3762,0,
+5,2.8,3.0,10,20,Altruist,166.7396,0,0.1619,0,
+5,2.8,3.0,10,20,ConditionalCooperator,173.8112,0,0.0667,0,
+5,2.8,3.0,10,20,GrimTrigger,175.7868,1,0.081,0,
+5,2.8,3.0,10,20,Insider,159.9193,0,0.119,0,
+5,2.8,3.0,10,20,Wary,169.6321,0,0.1381,0,
+5,2.8,3.0,10,20,EndgameGuesser,174.2554,0,0.2571,0,
+5,2.8,8.0,5,15,FreeRider,78.0108,0,0.3762,0,
+5,2.8,8.0,5,15,Altruist,107.8285,0,0.2381,0,
+5,2.8,8.0,5,15,ConditionalCooperator,113.8282,0,0.1571,0,Insider
+5,2.8,8.0,5,15,GrimTrigger,115.4986,1,0.1762,0,
+5,2.8,8.0,5,15,Insider,94.7245,0,0,0,
+5,2.8,8.0,5,15,Wary,109.6449,0,0.2,0,
+5,2.8,8.0,5,15,EndgameGuesser,114.2756,0,0.281,0,
+5,2.8,8.0,10,20,FreeRider,104.5491,0,0.3762,0,
+5,2.8,8.0,10,20,Altruist,166.7396,0,0.2524,0,
+5,2.8,8.0,10,20,ConditionalCooperator,173.8112,0,0.1571,0,Insider
+5,2.8,8.0,10,20,GrimTrigger,175.7868,1,0.1762,0,
+5,2.8,8.0,10,20,Insider,154.9193,0,0,0,
+5,2.8,8.0,10,20,Wary,169.6321,0,0.1857,0,
+5,2.8,8.0,10,20,EndgameGuesser,174.2554,0,0.281,0,
+6,1.2,0.0,5,15,FreeRider,36.3763,1,0.9004,0,
+6,1.2,0.0,5,15,Altruist,-15.2599,0,0,0,
+6,1.2,0.0,5,15,ConditionalCooperator,7.6988,0,0,0,Altruist
+6,1.2,0.0,5,15,GrimTrigger,18.2173,0,0,0,Altruist ConditionalCooperator
+6,1.2,0.0,5,15,Insider,9.0732,0,0.039,0,
+6,1.2,0.0,5,15,Wary,15.2778,0,0.039,0,Altruist ConditionalCooperator
+6,1.2,0.0,5,15,EndgameGuesser,10.5139,0,0.0216,0,Altruist ConditionalCooperator
+6,1.2,0.0,10,20,FreeRider,48.7193,1,0.8225,0,
+6,1.2,0.0,10,20,Altruist,-19.0655,0,0,0,
+6,1.2,0.0,10,20,ConditionalCooperator,13.9431,0,0,0,Altruist
+6,1.2,0.0,10,20,GrimTrigger,27.0844,0,0,0,Altruist ConditionalCooperator
+6,1.2,0.0,10,20,Insider,15.2567,0,0.0476,0,
+6,1.2,0.0,10,20,Wary,21.1983,0,0.0866,0,Altruist ConditionalCooperator
+6,1.2,0.0,10,20,EndgameGuesser,16.6817,0,0.0433,0,Altruist ConditionalCooperator
+6,1.2,3.0,5,15,FreeRider,36.3763,1,0.9048,0,
+6,1.2,3.0,5,15,Altruist,-15.2599,0,0,0,
+6,1.2,3.0,5,15,ConditionalCooperator,7.6988,0,0,0,Altruist
+6,1.2,3.0,5,15,GrimTrigger,18.2173,0,0,0,Altruist ConditionalCooperator
+6,1.2,3.0,5,15,Insider,6.0732,0,0.0152,0,
+6,1.2,3.0,5,15,Wary,15.2778,0,0.0455,0,Altruist ConditionalCooperator
+6,1.2,3.0,5,15,EndgameGuesser,10.5139,0,0.0346,0,Altruist ConditionalCooperator
+6,1.2,3.0,10,20,FreeRider,48.7193,1,0.8225,0,
+6,1.2,3.0,10,20,Altruist,-19.0655,0,0,0,
+6,1.2,3.0,10,20,ConditionalCooperator,13.9431,0,0,0,Altruist
+6,1.2,3.0,10,20,GrimTrigger,27.0844,0,0,0,Altruist ConditionalCooperator
+6,1.2,3.0,10,20,Insider,12.2567,0,0.0195,0,
+6,1.2,3.0,10,20,Wary,21.1983,0,0.0931,0,Altruist ConditionalCooperator
+6,1.2,3.0,10,20,EndgameGuesser,16.6817,0,0.0649,0,Altruist ConditionalCooperator
+6,1.2,8.0,5,15,FreeRider,36.3763,1,0.9048,0,
+6,1.2,8.0,5,15,Altruist,-15.2599,0,0,0,
+6,1.2,8.0,5,15,ConditionalCooperator,7.6988,0,0,0,Altruist Insider
+6,1.2,8.0,5,15,GrimTrigger,18.2173,0,0,0,Altruist ConditionalCooperator Insider
+6,1.2,8.0,5,15,Insider,1.0732,0,0,0,
+6,1.2,8.0,5,15,Wary,15.2778,0,0.0476,0,Altruist ConditionalCooperator Insider
+6,1.2,8.0,5,15,EndgameGuesser,10.5139,0,0.0476,0,Altruist ConditionalCooperator Insider
+6,1.2,8.0,10,20,FreeRider,48.7193,1,0.8247,0,
+6,1.2,8.0,10,20,Altruist,-19.0655,0,0,0,
+6,1.2,8.0,10,20,ConditionalCooperator,13.9431,0,0,0,Altruist Insider
+6,1.2,8.0,10,20,GrimTrigger,27.0844,0,0,0,Altruist ConditionalCooperator Insider
+6,1.2,8.0,10,20,Insider,7.2567,0,0,0,
+6,1.2,8.0,10,20,Wary,21.1983,0,0.0952,0,Altruist ConditionalCooperator Insider
+6,1.2,8.0,10,20,EndgameGuesser,16.6817,0,0.0801,0,Altruist ConditionalCooperator Insider
+6,2.0,0.0,5,15,FreeRider,60.6611,0,0.6623,0,
+6,2.0,0.0,5,15,Altruist,41.0987,0,0.0152,0,
+6,2.0,0.0,5,15,ConditionalCooperator,57.7623,0,0.0152,0,Altruist
+6,2.0,0.0,5,15,GrimTrigger,64.9098,1,0.0152,0,Altruist ConditionalCooperator
+6,2.0,0.0,5,15,Insider,53.6763,0,0.1688,0,
+6,2.0,0.0,5,15,Wary,60.6824,0,0.0866,0,
+6,2.0,0.0,5,15,EndgameGuesser,59.6784,0,0.0844,0,
+6,2.0,0.0,10,20,FreeRider,81.9688,0,0.6407,0,
+6,2.0,0.0,10,20,Altruist,65.5408,0,0.0152,0,
+6,2.0,0.0,10,20,ConditionalCooperator,89.4902,0,0.0152,0,Altruist
+6,2.0,0.0,10,20,GrimTrigger,98.3321,1,0.0152,0,Altruist ConditionalCooperator
+6,2.0,0.0,10,20,Insider,85.5123,0,0.1688,0,
+6,2.0,0.0,10,20,Wary,92.234,0,0.1082,0,
+6,2.0,0.0,10,20,EndgameGuesser,91.392,0,0.0844,0,
+6,2.0,3.0,5,15,FreeRider,60.6611,0,0.6623,0,
+6,2.0,3.0,5,15,Altruist,41.0987,0,0.0152,0,
+6,2.0,3.0,5,15,ConditionalCooperator,57.7623,0,0.0152,0,Altruist
+6,2.0,3.0,5,15,GrimTrigger,64.9098,1,0.0152,0,Altruist ConditionalCooperator
+6,2.0,3.0,5,15,Insider,50.6763,0,0.0649,0,
+6,2.0,3.0,5,15,Wary,60.6824,0,0.0974,0,
+6,2.0,3.0,5,15,EndgameGuesser,59.6784,0,0.1753,0,
+6,2.0,3.0,10,20,FreeRider,81.9688,0,0.6407,0,
+6,2.0,3.0,10,20,Altruist,65.5408,0,0.0152,0,
+6,2.0,3.0,10,20,ConditionalCooperator,89.4902,0,0.0152,0,Altruist
+6,2.0,3.0,10,20,GrimTrigger,98.3321,1,0.0152,0,Altruist ConditionalCooperator
+6,2.0,3.0,10,20,Insider,82.5123,0,0.0649,0,
+6,2.0,3.0,10,20,Wary,92.234,0,0.119,0,
+6,2.0,3.0,10,20,EndgameGuesser,91.392,0,0.1753,0,
+6,2.0,8.0,5,15,FreeRider,60.6611,0,0.6623,0,
+6,2.0,8.0,5,15,Altruist,41.0987,0,0.0346,0,
+6,2.0,8.0,5,15,ConditionalCooperator,57.7623,0,0.0346,0,Altruist Insider
+6,2.0,8.0,5,15,GrimTrigger,64.9098,1,0.0346,0,Altruist ConditionalCooperator Insider
+6,2.0,8.0,5,15,Insider,45.6763,0,0,0,
+6,2.0,8.0,5,15,Wary,60.6824,0,0.1104,0,
+6,2.0,8.0,5,15,EndgameGuesser,59.6784,0,0.2208,0,
+6,2.0,8.0,10,20,FreeRider,81.9688,0,0.6407,0,
+6,2.0,8.0,10,20,Altruist,65.5408,0,0.0346,0,
+6,2.0,8.0,10,20,ConditionalCooperator,89.4902,0,0.0346,0,Altruist Insider
+6,2.0,8.0,10,20,GrimTrigger,98.3321,1,0.0346,0,Altruist ConditionalCooperator Insider
+6,2.0,8.0,10,20,Insider,77.5123,0,0,0,
+6,2.0,8.0,10,20,Wary,92.234,0,0.132,0,
+6,2.0,8.0,10,20,EndgameGuesser,91.392,0,0.2208,0,
+6,2.8,0.0,5,15,FreeRider,84.9259,0,0.4589,0,
+6,2.8,0.0,5,15,Altruist,97.5376,0,0.0671,0,
+6,2.8,0.0,5,15,ConditionalCooperator,107.8227,0,0.0368,0,
+6,2.8,0.0,5,15,GrimTrigger,111.59,1,0.0455,0,
+6,2.8,0.0,5,15,Insider,98.2752,0,0.2706,0,
+6,2.8,0.0,5,15,Wary,106.0831,0,0.1364,0,
+6,2.8,0.0,5,15,EndgameGuesser,108.8386,0,0.0952,0,
+6,2.8,0.0,10,20,FreeRider,114.8605,0,0.4567,0,
+6,2.8,0.0,10,20,Altruist,151.5542,0,0.0909,0,
+6,2.8,0.0,10,20,ConditionalCooperator,164.9829,0,0.0368,0,
+6,2.8,0.0,10,20,GrimTrigger,169.3561,1,0.0368,0,
+6,2.8,0.0,10,20,Insider,155.68,0,0.2489,0,
+6,2.8,0.0,10,20,Wary,163.1861,0,0.1472,0,
+6,2.8,0.0,10,20,EndgameGuesser,165.9916,0,0.0931,0,
+6,2.8,3.0,5,15,FreeRider,84.9259,0,0.4589,0,
+6,2.8,3.0,5,15,Altruist,97.5376,0,0.0714,0,
+6,2.8,3.0,5,15,ConditionalCooperator,107.8227,0,0.0368,0,
+6,2.8,3.0,5,15,GrimTrigger,111.59,1,0.0455,0,
+6,2.8,3.0,5,15,Insider,95.2752,0,0.0844,0,
+6,2.8,3.0,5,15,Wary,106.0831,0,0.1407,0,
+6,2.8,3.0,5,15,EndgameGuesser,108.8386,0,0.2727,0,
+6,2.8,3.0,10,20,FreeRider,114.8605,0,0.4567,0,
+6,2.8,3.0,10,20,Altruist,151.5542,0,0.0909,0,
+6,2.8,3.0,10,20,ConditionalCooperator,164.9829,0,0.0368,0,
+6,2.8,3.0,10,20,GrimTrigger,169.3561,1,0.0368,0,
+6,2.8,3.0,10,20,Insider,152.68,0,0.0844,0,
+6,2.8,3.0,10,20,Wary,163.1861,0,0.1515,0,
+6,2.8,3.0,10,20,EndgameGuesser,165.9916,0,0.2532,0,
+6,2.8,8.0,5,15,FreeRider,84.9259,0,0.4589,0,
+6,2.8,8.0,5,15,Altruist,97.5376,0,0.1234,0,
+6,2.8,8.0,5,15,ConditionalCooperator,107.8227,0,0.0887,0,Insider
+6,2.8,8.0,5,15,GrimTrigger,111.59,1,0.0974,0,
+6,2.8,8.0,5,15,Insider,90.2752,0,0,0,
+6,2.8,8.0,5,15,Wary,106.0831,0,0.1667,0,
+6,2.8,8.0,5,15,EndgameGuesser,108.8386,0,0.3052,0,
+6,2.8,8.0,10,20,FreeRider,114.8605,0,0.4567,0,
+6,2.8,8.0,10,20,Altruist,151.5542,0,0.1429,0,
+6,2.8,8.0,10,20,ConditionalCooperator,164.9829,0,0.0887,0,Insider
+6,2.8,8.0,10,20,GrimTrigger,169.3561,1,0.0887,0,
+6,2.8,8.0,10,20,Insider,147.68,0,0,0,
+6,2.8,8.0,10,20,Wary,163.1861,0,0.1775,0,
+6,2.8,8.0,10,20,EndgameGuesser,165.9916,0,0.2857,0,
