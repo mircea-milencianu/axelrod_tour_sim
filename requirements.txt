@@ -1,0 +1,6 @@
+# Axelrod fork, branch develop-matrix. The master and dev branches do not work with full_tour.py.
+axelrod @ git+https://github.com/mircea-milencianu/Axelrod.git@c76f4df94bbb02ed24a11f2b296b3c2ddbc48593
+# The fork imports pkg_resources, which newer setuptools versions no longer include.
+setuptools<81
+rich
+pytest

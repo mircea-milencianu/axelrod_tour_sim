@@ -4,3 +4,4 @@ tournament_default.csv
 tournament_mc.csv
 results_*
 single_run
+__pycache__/
