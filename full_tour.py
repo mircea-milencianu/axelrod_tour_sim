@@ -8,7 +8,7 @@ RUN_SCOPE: string
 SINGLE_RUN: bool
     Defines the type of run. 
         True:   single run;
-        False:  multiple runs with a constant DEVIATION that changes by a fixed step; REQUIRES STEP TO BE DEFINED!
+        False:  one run per deviation, from DEVIATION down in fixed steps; REQUIRES STEP TO BE DEFINED!
 STEP: int
     Value for which the DEVIATION decreases.
     The desired behaviour is to start with a large deviation and get close to 0, meaning a default tournament.
@@ -25,6 +25,7 @@ from random import uniform
 import axelrod as axl
 from rich import print
 import json
+import os
 
 from timeit import default_timer as timer
 
@@ -58,16 +59,25 @@ PROCESSES = cfg["processes"]
 
 
 def play_step_tournaments(players):
+    if DISTRIBUTION not in ("uniform", "normal"):
+        raise ValueError('A sweep needs "distribution" set to "uniform" or "normal".')
+    if STEP < 1:
+        raise ValueError('A sweep needs a "step" of at least 1.')
+
     local_deviation = DEVIATION
 
     while local_deviation >= 1:
         play_tournament(
-            players, f"{TOUR_NAME}_with_step_{STEP}_value_{local_deviation}"
+            players,
+            f"{TOUR_NAME}_with_step_{STEP}_value_{local_deviation}",
+            local_deviation,
         )
         local_deviation = local_deviation - STEP
 
 
-def play_tournament(players, tour_type):
+def play_tournament(players, tour_type, deviation):
+    start = timer()
+
     ### Tournament setup
     filename = ""
     if DISTRIBUTION == "uniform":
@@ -75,7 +85,7 @@ def play_tournament(players, tour_type):
             players,
             turns=TURNS,
             uniform=True,
-            deviation=DEVIATION,
+            deviation=deviation,
             repetitions=REPETITIONS,
         )
         filename = "uniform_distribution_tournament"
@@ -85,38 +95,39 @@ def play_tournament(players, tour_type):
             players,
             turns=TURNS,
             normal=True,
-            deviation=DEVIATION,
+            deviation=deviation,
             repetitions=REPETITIONS,
         )
+        # The Axelrod fork reads tournament.normal but never stores the argument.
+        tournament.normal = True
         filename = "normal_distribution_tournament"
     else:
         tournament = axl.Tournament(players, turns=TURNS, repetitions=REPETITIONS)
         filename = "default_tournament"
 
     ### Play tournament
-    result_set_mc = tournament.play(
-        filename="{}.csv".format(filename), processes=PROCESSES
-    )  #
+    # ResultMatrix writes to this same folder, so each run keeps its own raw data.
+    results_dir = "results_{}".format(tour_type)
+    os.makedirs(results_dir, exist_ok=True)
+    raw_results = "{}/{}.csv".format(results_dir, filename)
+
+    result_set_mc = tournament.play(filename=raw_results, processes=PROCESSES)
     matrix_mc = axl.ResultMatrix(
-        filename="{}.csv".format(filename),
+        filename=raw_results,
         players=players,
         repetitions=REPETITIONS,
         tour_type=tour_type,  #'montecarlo'
         run_scope=RUN_SCOPE,
+        progress_bar=False,  # True fails: the fork's result_matrix.py does not import tqdm
     )
     # winner_matrix = matrix_mc.create()
 
+    write_run_summary(results_dir, deviation, timer() - start)
 
-def main():
-    start = timer()
-    if SINGLE_RUN is True:
-        play_tournament(PLAYERS, TOUR_NAME)
-    else:
-        play_step_tournaments(PLAYERS)
-    end = timer()
 
+def write_run_summary(results_dir, deviation, run_time):
     run_summary = {
-        "run_time": end - start,
+        "run_time": run_time,
         "processes": PROCESSES,
         "run_scope": RUN_SCOPE,
         "tournament_name": TOUR_NAME,
@@ -124,12 +135,19 @@ def main():
         "distribution": DISTRIBUTION,
         "turns": TURNS,
         "repetitions": REPETITIONS,
-        "deviation": DEVIATION,
+        "deviation": deviation,
         "step": STEP,
         ## Add category for tour run results
     }
-    with open("results_{}/run_summary.json".format(TOUR_NAME), "w") as fp:
+    with open("{}/run_summary.json".format(results_dir), "w") as fp:
         json.dump(run_summary, fp)
+
+
+def main():
+    if SINGLE_RUN is True:
+        play_tournament(PLAYERS, TOUR_NAME, DEVIATION)
+    else:
+        play_step_tournaments(PLAYERS)
 
 
 if __name__ == "__main__":
