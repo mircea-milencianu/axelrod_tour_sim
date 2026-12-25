@@ -1,0 +1,17 @@
+group,condition,all_rounds,before_last,last_round
+insider_with_reciprocators,hidden,1.0,1.0,1.0
+insider_with_reciprocators,known,0.98,1.0,0.8
+insider_with_reciprocators,buyable_secret,0.98,1.0,0.8
+insider_with_reciprocators,buyable_visible,0.98,1.0,0.8
+insider_with_wary,hidden,1.0,1.0,1.0
+insider_with_wary,known,0.98,1.0,0.8
+insider_with_wary,buyable_secret,0.98,1.0,0.8
+insider_with_wary,buyable_visible,0.5055,0.5535,0.0727
+guesser_with_reciprocators,hidden,0.9658,0.9803,0.8352
+guesser_with_reciprocators,known,0.98,1.0,0.8
+guesser_with_reciprocators,buyable_secret,0.9658,0.9803,0.8352
+guesser_with_reciprocators,buyable_visible,0.9658,0.9803,0.8352
+all_groups_of_4,hidden,0.6846,0.6939,0.6009
+all_groups_of_4,known,0.6779,0.7028,0.454
+all_groups_of_4,buyable_secret,0.6746,0.6939,0.501
+all_groups_of_4,buyable_visible,0.635,0.6553,0.4517
